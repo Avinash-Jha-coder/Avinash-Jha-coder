@@ -1,32 +1,24 @@
-💫 About Me:
-Avinash has strong skills in Python and Flask, having built multiple web apps using these. He is proficient with front-end web technologies (HTML, CSS, JavaScript) and familiar with version control (Git). He also has experience applying machine learning (e.g. for the Fake News Detector) and working with data (e.g. SQL/database usage in the event app). Other tools include VS Code and Netlify for deployment. (Proficiency levels not specified explicitly.)
-
-Projects Completed
-Fake News Detector: A Python/Flask web application for classifying news articles (uses ML libraries). Developed the back-end and UI.
-Event Management Web App: A Flask-based system with a database to organize event schedules. Built features for event creation and user registration.
-Portfolio Website: Personal website built with HTML, CSS, and JavaScript, hosted on Netlify. Showcases Avinash’s projects and resume.
-Basic Calculator: A simple calculator app (likely in Python or JS) demonstrating GUI and logic implementation.
-Fun Facts (one-liners)
-Enjoys solving coding puzzles and participating in hackathons outside of coursework.
-Has a passion for learning new technologies through side projects and tutorials.
-Frequently contributes to peer study groups, exploring fun programming challenges.
-
-🌐 Socials:
-Instagram [LinkedIn](https://linkedin.com/in/Avinash Jha) X [Mastodon](https://mastodon.social/@Avinash Jha) email
-
-💻 Tech Stack:
-C CSS3 HTML5 Java JavaScript Python Netlify Vercel Render Windows Terminal Flask NPM Nodemon NodeJS React Native React Yarn Apache MongoDB MySQL MicrosoftSQLServer Canva Figma NumPy Pandas Matplotlib Git Arduino
-
-📊 GitHub Stats:
+# 💫 About Me:
+💻 About Me<br><br>I am a Computer Engineering student with a strong interest in full-stack web development. I enjoy building real-world projects and continuously improving both functionality and design. I focus on creating applications that are not only working but also visually appealing and user-friendly.<br><br>🚀 Technologies I Have Learned<br>Frontend Development:<br>HTML, CSS, responsive design, UI/UX improvements, animations<br>Backend Development:<br>Python using Flask<br>Database:<br>MySQL, SQLAlchemy<br>Programming & Problem Solving:<br>C programming, Data Structures (arrays, strings, DFS problems)<br>Core Subjects:<br>Database Management Systems (DBMS), Computer Networks, Software Engineering<br>📂 Projects I Have Built<br>Portfolio Website<br>A personal website to showcase my projects, certificates, and resume with a clean and professional design.<br>Basic Calculator<br>A simple calculator to strengthen my understanding of logic building and frontend development.<br>Fake News Detector<br>A web application built using Flask that predicts whether news is real or fake using basic machine learning concepts.<br>Event Management Web Application<br>A project designed to manage events and demonstrate real-world application flow.<br>Real Estate Marketplace (Ongoing)<br>A full-stack web application using Flask and MySQL for property listings and user interaction.<br>Programming Learning Platform (Ongoing)<br>A platform where students can learn programming through roadmaps, theory, quizzes, and practice problems.<br>⚡ Fun Facts About Me<br>I like improving the design and user experience of my projects again and again until it looks professional.<br>I prefer building practical projects rather than just studying theory.<br>I enjoy adding animations and interactive elements to make websites more engaging.<br>I focus on making projects that can be useful in real-world scenarios.
 
 
+## 🌐 Socials:
+[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/_advaitic_avi) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/Avinash Jha) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/9642Jha3138) [![Mastodon](https://img.shields.io/badge/-MASTODON-%232B90D9?logo=mastodon&logoColor=white)](https://mastodon.social/@Avinash Jha) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:avi20187885@gmail.com) 
 
+# 💻 Tech Stack:
+![C](https://img.shields.io/badge/c-%2300599C.svg?style=plastic&logo=c&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=plastic&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=plastic&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=plastic&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=plastic&logo=python&logoColor=ffdd54) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=plastic&logo=powershell&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=plastic&logo=php&logoColor=white) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=plastic&logo=windows-terminal&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=plastic&logo=netlify&logoColor=#00C7B7) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=plastic&logo=vercel&logoColor=white) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=plastic&logo=render&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=plastic&logo=express&logoColor=%2361DAFB) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=plastic&logo=flask&logoColor=white) ![Nodemon](https://img.shields.io/badge/NODEMON-%23323330.svg?style=plastic&logo=nodemon&logoColor=%BBDEAD) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=plastic&logo=node.js&logoColor=white) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=plastic&logo=react&logoColor=%2361DAFB) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=plastic&logo=react&logoColor=%2361DAFB) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=plastic&logo=react-router&logoColor=white) ![Yarn](https://img.shields.io/badge/yarn-%232C8EBB.svg?style=plastic&logo=yarn&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=plastic&logo=vite&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=plastic&logo=npm&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-black?style=plastic&logo=JSON%20web%20tokens) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=plastic&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=plastic&logo=mysql&logoColor=white) ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=plastic&logo=microsoft%20sql%20server&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=plastic&logo=figma&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=plastic&logo=Canva&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=plastic&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=plastic&logo=numpy&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=plastic&logo=Matplotlib&logoColor=black) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=plastic&logo=git&logoColor=white) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=plastic&logo=Arduino&logoColor=white)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.vercel.app/api?username=Avinash-Jha-coder&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
+![](https://nirzak-streak-stats.vercel.app/?user=Avinash-Jha-coder&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=Avinash-Jha-coder&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
+### ✍️ Random Dev Quote
+![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
+### 🔝 Top Contributed Repo
+![](https://github-contributor-stats.vercel.app/api?username=Avinash-Jha-coder&limit=5&theme=dark&combine_all_yearly_contributions=true)
 
-🏆 GitHub Trophies
+---
+[![](https://visitcount.itsvg.in/api?id=Avinash-Jha-coder&icon=2&color=13)](https://visitcount.itsvg.in)
 
-
-✍️ Random Dev Quote
-
-
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
